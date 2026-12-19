@@ -12,6 +12,9 @@ tracking pour les apps mobiles, qui part des objectifs business et non des event
 toutes les apps mobiles, un KPI de référence pour chacun, et le tracking minimum qui les rend lisibles.
 [Site](https://igniters-studio.github.io/area-framework/fr/)
 
+**area-core**, en test sur de vraies apps avant sa sortie : AREA appliqué au repo d'une app, en local, avec l'agent
+de code du développeur.
+
 ## Apps
 
 | App | Ce qu'elle fait | Statut |
@@ -22,8 +25,8 @@ toutes les apps mobiles, un KPI de référence pour chacun, et le tracking minim
 
 ## Outillage
 
-**supertrack** : un outil payant qui audite le tracking d'une app à partir de son code, et le vérifie à
-chaque pull request, au regard d'AREA.
+**supertrack** : un outil payant, en construction. D'abord un diagnostic du tracking, mené par des agents et
+validé par Kevin : le verdict de chaque KPI de l'app. Ensuite, un contrôle à chaque pull request, au regard d'AREA.
 
 ## Suivre la construction
 
